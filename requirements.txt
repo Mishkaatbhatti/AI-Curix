@@ -1,0 +1,8 @@
+opencv-python
+tensorflow==2.19.0
+numpy
+h5py
+Pillow
+groq
+dotenv
+pathlib
